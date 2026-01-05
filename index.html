@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mod Games Downloads</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background: #0b0f1a;
+  color: #ffffff;
+  padding: 20px;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+header h1 {
+  color: #4aa3ff;
+  font-size: 2.4rem;
+}
+header p {
+  color: #b0b0b0;
+  margin-top: 10px;
+}
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+.game-card {
+  background: #12182a;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+  transition: transform .3s;
+}
+.game-card:hover {
+  transform: translateY(-6px);
+}
+.game-image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.game-content {
+  padding: 18px;
+}
+.game-title {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+.game-desc {
+  color: #9fd3ff;
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+.platforms {
+  font-size: 0.85rem;
+  color: #cfcfcf;
+  margin-bottom: 16px;
+}
+.download-btn {
+  display: block;
+  text-align: center;
+  padding: 13px;
+  background: linear-gradient(90deg,#3b82f6,#4aa3ff);
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background .3s;
+}
+.download-btn:hover {
+  background: linear-gradient(90deg,#2563eb,#3b82f6);
+}
+footer {
+  text-align: center;
+  margin-top: 50px;
+  color: #777;
+  font-size: 0.85rem;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <h1>Top Mod Games</h1>
+  <p>Download popular games with unlocked features and unlimited resources</p>
+</header>
+
+<div class="games-grid">
+
+<!-- BASEBALL 9 -->
+<div class="game-card">
+  <div class="game-image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN-HU4ND6Jrz7qoNO0ofV7TWNiqceAQRKqc91XIuTZow&s=10" alt="Baseball 9">
+  </div>
+  <div class="game-content">
+    <div class="game-title">BASEBALL 9</div>
+    <div class="game-desc">MOD v3.7.1 – Unlimited Money</div>
+    <div class="platforms">Android • Windows • iOS</div>
+    <a href="#" class="download-btn">Download</a>
+  </div>
+</div>
+
+<!-- GTA 5 -->
+<div class="game-card">
+  <div class="game-image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaX8wrV1AON47SN7HUnc3kFJfOt1nT7IDr1ERozYA5IA&s=10" alt="GTA 5">
+  </div>
+  <div class="game-content">
+    <div class="game-title">GTA 5 APK MOD</div>
+    <div class="game-desc">Unlocked • Unlimited Money</div>
+    <div class="platforms">Android • Windows • iOS</div>
+    <a href="#" class="download-btn">Download</a>
+  </div>
+</div>
+
+<!-- ROBLOX -->
+<div class="game-card">
+  <div class="game-image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNWm2NO331zjP72YOWKThSBTkQNCM3ESrWJW2aUg2grw&s=10" alt="Roblox">
+  </div>
+  <div class="game-content">
+    <div class="game-title">Roblox Mod Menu</div>
+    <div class="game-desc">Unlimited Robux • Unlocked Skins</div>
+    <div class="platforms">Android • Windows • iOS</div>
+    <a href="#" class="download-btn">Download</a>
+  </div>
+</div>
+
+<!-- DARKEST DAYS -->
+<div class="game-card">
+  <div class="game-image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdndLp25Qx6GGAOTFvw1L2k95jiX67LrjcYnvcajOHPg&s=10" alt="Darkest Days">
+  </div>
+  <div class="game-content">
+    <div class="game-title">Darkest Days</div>
+    <div class="game-desc">MOD v2.0.4 – Unlimited Gold</div>
+    <div class="platforms">Android • iOS</div>
+    <a href="#" class="download-btn">Download</a>
+  </div>
+</div>
+
+</div>
+
+<footer>
+  <p>All content is provided for educational and testing purposes only.</p>
+</footer>
+
+</div>
+
+<script>
+// Rotating download links
+const links = [
+  "https://otieu.com/4/10388406",
+  "https://otieu.com/4/10419055"
+];
+
+let index = 0;
+document.querySelectorAll('.download-btn').forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.preventDefault();
+    window.location.href = links[index % links.length];
+    index++;
+  });
+});
+</script>
+
+</body>
+</html>
